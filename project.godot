@@ -1,0 +1,23 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="Senet"
+run/main_scene="res://game/senet_root.tscn"
+config/features=PackedStringArray("4.7")
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/stretch/mode="canvas_items"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/bdg_retro_menu/plugin.cfg", "res://addons/gdUnit4/plugin.cfg", "res://addons/bdg_context/plugin.cfg", "res://addons/bdg_board_game_ai/plugin.cfg")
+
+[rendering]
+
+environment/defaults/default_clear_color=Color(0.07, 0.055, 0.045, 1)
